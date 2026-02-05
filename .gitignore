@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# YOLO weights
+*.pt
+
+# Uploaded & output images
+static/uploads/
+static/results/
+
+# OS files
+.DS_Store
+Thumbs.db
